@@ -1,0 +1,114 @@
+/**
+ * @file: profile.config.ts
+ * @author: Atharva Govindwar
+ * @summary: A data-driven problem solver and aspiring software engineer.
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  languages: [
+    "C",        // 85%
+    "C++",      // 90%
+    "Java",     // 80%
+    "Python",   // 85%
+  ],
+  frontend: [
+    "HTML",     // 90%
+    "CSS",      // 85%
+    "JavaScript"// 80%
+  ],
+  backend: [
+    "Node.js",  // 75%
+    "SQL",      // 85%
+  ],
+  tools: ["Git", "VS Code", "Linux", "Streamlit"],
+  core: ["DSA", "OOP", "DBMS", "Operating Systems"]
+};
+
+// --------------------------------------------------
+// 2. PROJECT EXPERIENCE LOG
+// --------------------------------------------------
+
+class ProfessionalHistory {
+
+  /** * PROJECT 1
+   * @period 2025
+   */
+  public async Titanic_Survival_Model(): Promise<Impact> {
+    const role = "Machine Learning Developer";
+
+    const model = "Logistic Regression";
+    const preprocessing = [
+      "Missing Value Handling",
+      "Categorical Encoding",
+      "Feature Selection"
+    ];
+
+    const insights = "Survival patterns based on age, gender, class";
+
+    const deployment = "Streamlit Web App (Live Predictions)";
+
+    return { role, model, preprocessing, insights, deployment };
+  }
+
+  /** * PROJECT 2
+   * @period 2025
+   */
+  public Bankruptcy_Prediction_App(): void {
+    this.role = "ML + Full Stack Developer";
+    this.model = "Logistic Regression";
+
+    // Built classification system for financial risk prediction
+    // Designed interactive UI using Streamlit
+    // Improved reliability via feature selection & preprocessing
+  }
+}
+
+// --------------------------------------------------
+// 3. COMPETITIVE & TECH ACHIEVEMENTS
+// --------------------------------------------------
+
+interface CodingStats {
+  platform: string;
+  achievement: string;
+}
+
+const trophyCabinet: CodingStats[] = [
+  {
+    platform: "LeetCode",
+    achievement: "Solved 100+ DSA problems",
+  },
+  {
+    platform: "Problem Solving",
+    achievement: "Strong analytical & optimization skills",
+  }
+];
+
+// --------------------------------------------------
+// 4. ACADEMIC BACKGROUND
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  [
+    "JSPM’s Rajarshi Shahu College of Engineering, Pune",
+    "B.Tech Computer Science Engineering (CGPA: 8.03)"
+  ]
+]);
+
+// --------------------------------------------------
+// 5. PROFILE SUMMARY (RUNTIME METADATA)
+// --------------------------------------------------
+
+const profile = {
+  name: "Atharva Govindwar",
+  role: "Aspiring Software Engineer",
+  focus: ["DSA", "Machine Learning", "Web Development"],
+  status: "Open to Opportunities",
+  location: "Pune, India"
+};
+
+export default new ProfessionalHistory();
+```
